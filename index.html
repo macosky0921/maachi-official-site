@@ -248,8 +248,6 @@ section { padding: 80px 0; }
 }
 .facts li strong { font-size: 15px; color: var(--text); font-weight: 700; }
 /* ===== Activities ===== */
-.news { background: var(--cream); }
-.news .news-item { margin-bottom: 0; }
 .activities { background: var(--cream); }
 .act-grid {
   display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;
@@ -509,8 +507,6 @@ section { padding: 80px 0; }
 .book-featured .f-desc { font-size: 14.5px; color: var(--text-soft); line-height: 1.85; margin-bottom: 26px; }
 .f-highlight { display: inline; color: var(--pink-deep); font-weight: 400; background: linear-gradient(transparent 60%, var(--pink-light) 60%); }
 .book-featured .f-btns { display: flex; gap: 12px; flex-wrap: wrap; }
-.coffee-featured .coffee-imgs { flex-shrink: 0; width: 340px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.coffee-featured .coffee-imgs img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 14px; box-shadow: 0 12px 30px rgba(61,107,88,0.22); }
 
 /* Amazonレビュー評価サマリー */
 .book-review {
@@ -691,8 +687,6 @@ section { padding: 80px 0; }
   .mag-grid { grid-template-columns: repeat(3, 1fr); gap: 22px 14px; }
   .book-featured { flex-direction: column; text-align: center; gap: 28px; padding: 36px 26px; }
   .book-featured .cover-img { width: 180px; margin: 0 auto; }
-  .coffee-featured .coffee-imgs { width: 100%; max-width: 320px; margin: 0 auto; }
-  .book-featured.coffee-featured .f-title { font-size: 20px; white-space: nowrap; }
   .book-featured .f-text { display: flex; flex-direction: column; align-items: center; }
   .book-featured .f-title { font-size: 24px; }
   .book-secondary { grid-template-columns: 1fr; }
@@ -782,31 +776,6 @@ section { padding: 80px 0; }
           <li>時短家事コーディネーター basic</li>
           <li>アロマ検定1級</li>
         </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== News（お知らせ） ===== -->
-<section class="news" id="news">
-  <div class="wrap">
-    <div class="section-label">
-      <span class="en">News</span>
-      <span class="ja serif">お知らせ</span>
-    </div>
-    <!-- コーヒー予約販売（2026-11-12〜11/19 23:59）。終了後は「過去に販売した商品」へ戻す -->
-    <div class="book-featured coffee-featured news-item">
-      <a class="coffee-imgs" href="https://happypiece.stores.jp/" target="_blank" rel="noopener">
-        <img src="images/coffee-1.jpg" alt="オリジナルドリップコーヒー Cozy time">
-        <img src="images/coffee-2.jpg" alt="オリジナルドリップコーヒー Decaf time">
-      </a>
-      <div class="f-text">
-        <span class="book-badge">予約販売中</span>
-        <div class="f-title serif">オリジナルドリップコーヒー</div>
-        <p class="f-desc">まあちブレンド「Cozy time」と、デカフェ「Decaf time」。2年ぶりの再販です。5袋セット・10袋セット・2種の飲み比べセットをご用意しました。12月上旬〜中旬のお届けなので、クリスマスや年末のご挨拶にも間に合います。<strong class="f-highlight">ご予約は11/19（木）23:59まで</strong></p>
-        <div class="f-btns">
-          <a class="btn" href="https://happypiece.stores.jp/" target="_blank" rel="noopener">ご予約はこちら ↗</a>
-        </div>
       </div>
     </div>
   </div>
@@ -1104,9 +1073,17 @@ section { padding: 80px 0; }
       <figure><img src="images/suchan-6.jpg" alt="お部屋が片付いて嬉しいシーン" loading="lazy"></figure>
     </div>
 
-    <!-- 過去の販売商品：クッキー（コーヒーは予約販売中のため上へ移動中） -->
+    <!-- 過去の販売商品：コーヒー・クッキー -->
     <div class="goods-past">
       <p class="suchan-label">過去に販売した商品<span class="past-ended">（現在は販売を終了）</span></p>
+
+      <div class="past-item">
+        <h4 class="past-name serif">オリジナルドリップコーヒー</h4>
+        <div class="past-photos">
+          <figure><img src="images/coffee-1.jpg" alt="オリジナルドリップコーヒー Cozy time" loading="lazy"></figure>
+          <figure><img src="images/coffee-2.jpg" alt="オリジナルドリップコーヒー Decaf time" loading="lazy"></figure>
+        </div>
+      </div>
 
       <div class="past-item">
         <h4 class="past-name serif">オリジナルクッキー缶</h4>
